@@ -1,1 +1,1 @@
-Welcome to the mibeeiot.github.io wiki!
+欢迎来到 miBEE Wiki 的首页，[点击这里跳到目录列表](mibeeiot.github.io)
